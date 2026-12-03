@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://vrvcqh0jkegb"]
+
+[ext_resource type="Script" uid="uid://vk8nlrnn1qs4" path="res://dialogue_example_ui.gd" id="1_qwacl"]
+
+[node name="Dialogue" type="Control" unique_id=1911771371]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qwacl")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=887222432]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 67.0
+offset_top = -212.0
+offset_right = -67.0
+offset_bottom = -33.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=675173016]
+layout_mode = 2
+
+[node name="CharacterLabel" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1341578048]
+layout_mode = 2
+text = "CharacterName"
+
+[node name="Dialogue" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=1171355100]
+custom_minimum_size = Vector2(0, 115)
+layout_mode = 2
+bbcode_enabled = true
+text = "Dialogue goes here"
+
+[node name="Choices" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=758766583]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="OptionAButton" type="Button" parent="PanelContainer/VBoxContainer/Choices" unique_id=176204279]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Continue"
+
+[node name="OptionBButton" type="Button" parent="PanelContainer/VBoxContainer/Choices" unique_id=1733770785]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SecondChoice"

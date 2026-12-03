@@ -1,0 +1,6 @@
+id,character,text,choice_a_text,choice_a_next,choice_b_text,choice_b_next,req_flag,set_flag
+intro,Chris,"Welcome, to the [b]secret[/b] Godot project. No task done, no entry",Complete the task,task,Inspect the Godot project,project,,
+task,Narrator,"You fumble around with your keyboard, oh my god.. Which button do I press",Continue,intro,,,,task_complete
+project,Chris,Task completers only bud...,Show your completed task,vip_room,Back to the lobby,intro,,
+vip_room,Chris,I knew you could do this... Come on in!,Celebrate with Pizza,pizza,,,task_complete,vip_unlocked
+pizza,Narrator,You consume a thin based pizza slice - thanks Brick Pizza,Play again?,intro,,,,

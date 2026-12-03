@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bdqejfl316aow"
+
+[deps]
+
+files=["res://CSVFiles/DialogueGodot.character.translation", "res://CSVFiles/DialogueGodot.text.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.req.translation", "res://CSVFiles/DialogueGodot.set.translation"]
+
+source_file="res://CSVFiles/DialogueGodot.csv"
+dest_files=["res://CSVFiles/DialogueGodot.character.translation", "res://CSVFiles/DialogueGodot.text.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.choice.translation", "res://CSVFiles/DialogueGodot.req.translation", "res://CSVFiles/DialogueGodot.set.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
